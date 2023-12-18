@@ -7,14 +7,17 @@ Here are the links to the Baby Shutter Tester documentation
 | [BabyShutterTester UserManual 2.0.0 English](https://github.com/sebastienroy/shutter_speed_tester/blob/master/baby_shutter_tester/documentation/2.0.0/BabyShutterTester_UserManual_en_2.0.0_--.pdf)  | Firmware version 2.0.0 and above|
 |[BabyShutterTester UserManual 2.0.0 Deutch](https://github.com/sebastienroy/shutter_speed_tester/blob/master/baby_shutter_tester/documentation/2.0.0/BabyShutterTester_UserManual_de_2.0.0_--.pdf)|  |
 |[BabyShutterTester UserManual 2.0.0 Français](https://github.com/sebastienroy/shutter_speed_tester/blob/master/baby_shutter_tester/documentation/2.0.0/BabyShutterTester_UserManual_fr_2.0.0_--.pdf)|  |
-| | Firmware version v1.1.0 to v1.2.1 |
+| [BabyShutterTester UserManual 1.1.0 English](https://github.com/sebastienroy/shutter_speed_tester/blob/master/baby_shutter_tester/documentation/1.1.0/BabyShutterTester_Manual_en_1.1.0_-C.pdf) | Firmware version v1.1.0 to v1.2.1 |
+| [BabyShutterTester UserManual 1.1.0 Deutch](https://github.com/sebastienroy/shutter_speed_tester/blob/master/baby_shutter_tester/documentation/1.1.0/BabyShutterTester_Manual_de_1.1.0_-C.pdf) |   |
+| [BabyShutterTester UserManual 1.1.0 Français](https://github.com/sebastienroy/shutter_speed_tester/blob/master/baby_shutter_tester/documentation/1.1.0/BabyShutterTester_Manual_fr_1.1.0_-C.pdf) |   |
 
 # Shutter Lover
 
 Here are the links to the Shutter Lover Documentation
 | Links | Applies to |
 |-------| -----------|
-| | Firmware version 2.0.0 and above|
-| | Firmware version v1.1.0 to v1.2.1 |
+| [ShutterLover UserManual 1.0.0 English](https://github.com/sebastienroy/shutter_speed_tester/blob/master/shutter_lover/documentation/ShutterLover_Manual_en.pdf)| Firmware version 1.0.0 and above|
+| [ShutterLover UserManual 1.0.0 Français](https://github.com/sebastienroy/shutter_speed_tester/blob/master/shutter_lover/documentation/ShutterLover_Manual_fr.pdf)|  |
+
 
 
