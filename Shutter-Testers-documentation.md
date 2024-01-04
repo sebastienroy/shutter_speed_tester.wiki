@@ -1,12 +1,12 @@
-# Baby Shutter Tester
-
-Here are the links to the Baby Shutter Tester documentation.  
-
 In order to know what is your firmware version: 
 - Power on your device
 - Long press the button to change the operating mode
 - Change the mode until you are in the information mode 
 - firmware version is displayed
+
+# Baby Shutter Tester  
+
+Here are the links to the Baby Shutter Tester documentation.  
 
 | Links | Applies to |
 |-------| -----------|
