@@ -25,7 +25,7 @@ Here are the links to the Baby Shutter Tester documentation.
 Here are the links to the Shutter Lover Documentation
 | Links | Applies to |
 |-------| -----------|
-| [ShutterLover UserManual 1.1.0 English](https://github.com/sebastienroy/shutter_speed_tester/blob/master/shutter_lover/documentation/1.1.0/ShutterLover_UserManual_en_1.1.0_--.pdf)| Last version: Firmware version 1.1.0|
+| [ShutterLover UserManual 1.1.0 English](https://github.com/sebastienroy/shutter_speed_tester/blob/master/shutter_lover/documentation/1.1.0/ShutterLover_UserManual_en_1.1.0_--.pdf)| Last version: Firmware version 1.1.1 and above|
 | [ShutterLover UserManual 1.1.0 Français](https://github.com/sebastienroy/shutter_speed_tester/blob/master/shutter_lover/documentation/1.1.0/ShutterLover_UserManual_fr_1.1.0_--.pdf)|  |
 | [ShutterLover UserManual 1.0.0 English](https://github.com/sebastienroy/shutter_speed_tester/blob/master/shutter_lover/documentation/1.0.0/ShutterLover_UserManual_en_1.0.0_--.pdf)| Firmware version 1.0.0|
 | [ShutterLover UserManual 1.0.0 Français](https://github.com/sebastienroy/shutter_speed_tester/blob/master/shutter_lover/documentation/1.0.0/ShutterLover_UserManual_fr_1.0.0_--.pdf)|  |
