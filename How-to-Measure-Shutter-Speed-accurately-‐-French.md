@@ -93,7 +93,17 @@ Pour qu'une mesure par chronomètre soit juste il faut donc:
 A contrario, la mesure par intégration est juste même dans le cas d'un obturateur réel, et quel que soit le profil d'ouverture et de fermeture de l'obturateur. Ce qu'elle mesure étant par construction le temps effectif, la valeur mesurée est représentative de l'exposition de la pellicule à cette vitesse là.  
 A noter que la mesure par intégration est parfaitement indépendante de l'intensité de la source lumineuse du dispositif. Comme H et E0 sont affectés de la même façon par l'intensité de la source lumineuse, ce facteur s'élimine dans la formule de calcul et le résultat final n'est pas influencé par cette intensité.  
 
+Il existe deux familles d'obturateurs : les obturateurs centraux et les obturateurs plans focal.  
+Ces deux familles présentent des caractéristiques très différentes. Elles nécessitent des méthodes de test adaptées à leur caractéristiques techniques
 
 # Obturateur central
+Un obturateur central est un obturateur situé proche du centre optique de l'appareil photo. Il est également appelé "leaf shutter" en anglais car constitué de feuillets qui vont s'écarter ou se refermer pour laisser passer ou pas la lumière.  On trouve sur ce type d'obturateur principalement aux deux extrémités de la gammes des appareils photos : sur les moyens et grands formats d'une part et sur les "point and shoot" d'autre part.
+
+Un obturateur central a pour caractéristique de permettre l'illumination simultanée de l'ensemble de l'image. 
+
 # Obturateur plan focal
+
+Un obturateur plan focal est un obturateur qui agit à proximité du plan focal de l'appareil photo. Il est constitué de deux rideaux. On trouve ce type d'obturateur principalement sur les formats 24x36 reflexes et télémétriques. 
+
+Un obturateur plan focal a pour caractéristique de ne pas illuminer simultanément chaque point de l'image.  
 # Conclusion
