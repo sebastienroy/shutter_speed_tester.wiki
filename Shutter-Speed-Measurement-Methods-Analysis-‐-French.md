@@ -44,10 +44,10 @@ C'est précisément pour répondre à ces questions que j'ai rédigé cet articl
 
 Une pellicule argentique permet de retranscrire une large gamme de nuances de luminosité, à condition d'être correctement exposée. Il y a une quantité idéale de lumière qui permet d'obtenir la meilleure dynamique de la pellicule, c'est à dire le plus de nuances à la fois dans les ombres et les basses lumières. Cette quantité idéale de lumière dépend uniquement de la sensibilité "nominale" de la pellicule. Si la scène est peu lumineuse, le photographe devra faire rentre beaucoup de cette faible lumière dans l'appareil pour éviter la sous-exposition. Si la scène est très lumineuse le photographe devra restreindre la quantité de lumière rentrant dans son appareil pour éviter la sur-exposition.
 Il dispose pour cela de deux paramètres : l'ouverture du diaphragme et la durée d'exposition.  
-L'ouverture du diaphragme régit l'intensité lumineuse.  
-L'obturateur régit sa durée.  
-L'exposition de la pellicule est le produit de l'intensité par la durée d'exposition (voir figure 1). C'est l'aire du rectangle H. Le but du photographe est que cette aire soit toujours la même : si l'intensité lumineuse est faible il faut que le temps soit long. Si l'intensité lumineuse est forte, il faut que le temps soit court.
-Afin de permettre la plus grande souplesse d'utilisation possible dans des conditions d'illumination très variées, les fabricants d'obturateurs se sont attachés à pouvoir permettre à la fois des vitesses lentes, de l'ordre de la seconde, et des vitesses très rapides, de l'ordre du millième de seconde.
+L'ouverture du diaphragme agit sur l'intensité lumineuse qui frappe la pellicule.  
+L'obturateur agit sur sa durée.  
+L'exposition de la pellicule est le produit de l'intensité par la durée d'exposition (voir figure 1). C'est l'aire du rectangle H. Le but du photographe est que cette aire soit toujours la même : si l'intensité lumineuse est faible il faut que le temps soit long (figure 2). Si l'intensité lumineuse est forte, il faut que le temps soit court (figure 3).
+Afin de permettre la plus grande souplesse d'utilisation possible dans des conditions d'illumination très variées, les fabricants d'obturateurs se sont attachés à pouvoir permettre à la fois des vitesses lentes, de l'ordre de la seconde, et des vitesses très rapides, de l'ordre du millième de seconde. C'est ces vitesses élevées (c'est à dire les temps d'exposition courts) qui représente le plus grand challenge technique pour les fabricants d'obturateurs. Nous verrons également que c'est à ces vitesses élevées que les testeurs d'obturateurs sont le plus en difficulté.
 
 
 
