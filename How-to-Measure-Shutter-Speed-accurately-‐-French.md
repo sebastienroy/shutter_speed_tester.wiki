@@ -23,8 +23,9 @@
 # Préambule
 
 Scientifique de formation, ingénieur de métier, et photographe argentique de loisir, c'est pour vérifier la fiabilité de mon appareil photo que je me suis fabriqué mon premier testeur d'obturateur, dont j'ai publié les plans en open-source. De nombreuses personnes m'ayant demandé de leur en fabriquer un exemplaire, j'en ai fait une petite activité commerciale. C'est à partir de ce moment que je me suis rendu compte que mesurer une vitesse d'obturation fait partie des choses qui ont l'air simple à première vue mais qui est en réalité bien plus complexe qu'il n'y parait.  
-C'est pour prendre en compte cette complexité que je me suis efforcé d'améliorer sans cesse mes appareils, que je commercialise maintenant sur le site [PhotographyElectronics.com](https://photographyelectronics.com).
-Afin d'aider le plus grand nombre à comprendre pourquoi mesurer la vitesse d'un obturateur n'est pas chose facile, et comment mes propres appareils font face à cette difficulté j'ai rassemblé dans cet article l'état de mes propres connaissances et de mes analyses.
+C'est pour prendre en compte cette complexité que je me suis efforcé d'améliorer sans cesse mes appareils, que je commercialise maintenant sur le site [PhotographyElectronics.com](https://photographyelectronics.com).  
+Afin d'aider le plus grand nombre à comprendre pourquoi mesurer la vitesse d'un obturateur n'est pas chose facile, et comment mes propres appareils font face à cette difficulté ,j'ai rassemblé dans cet article l'état de mes propres connaissances et de mes analyses.  
+Il y a quelques notions un peu techniques mais j'espère que cela restera compréhensible par le plus grand nombre.  
  
 # Introduction
 
