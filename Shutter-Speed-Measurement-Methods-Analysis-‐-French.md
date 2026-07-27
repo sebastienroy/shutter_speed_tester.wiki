@@ -1,0 +1,45 @@
+# Plan
+- Introduction
+  - problématique de la photo : la bonne quantité de lumière
+  - role de l'obturateur
+  - différents types d'obturateur
+  - différentes méthodes 
+    - sonore
+    - lumière : chronomètre
+    - lumière : intégration
+- Obturateur Central
+    -  Problématique : overture/fermeture progressive 
+    - mesure avec un chronomètre
+    - mesure par intégration
+- Obturateur plan focal
+    - problématique : ombrage
+    - cas des 3 capteurs
+    - Prise en compte par chronomètre
+    - Prise en compte par intégration
+-  Conclusion
+  - chronomètre : limité mais simple à mettre en oeuvre
+  - intégration : exigent mais permet de résoudre tous les pb.
+ 
+# Introduction
+
+Suite à l'essor de la photographie numérique dans les années 2000, la photographie argentique a rapidement périclité et quasiment disparu en tant qu'industrie. La pratique de la photographie argentique subsiste à la marge toutefois en tant que loisir et pratique artistique, grâce à la persistance de la disponibilité de pellicules, dont la fabrication est en partie portée à bout de bras par l'industrie du cinéma.  
+Depuis quelques années cette pratique voit même un regain d'intérêt auprès des jeunes générations, qui y voient une approche différente de la photographie. Une autre rendu, une autre approche, une autre démarche.  
+L'offre en appareils photo argentiques neufs étant très restreinte, les adeptes de la pratique argentique se tournent majoritairement vers les appareils photographiques d'occasion. L'offre en appareils argentiques d'occasion est pléthorique, puisqu'il est possible de trouver sur le marché toutes les générations d'appareils photos.  
+Ces appareils commencent cependant à afficher un âge vénérable. Le modèle Canon AE-1, par exemple, qui fait partie des appareils très prisés des nouvelles générations de photographes argentiques, a été produit de 1976 à 1984. Les exemplaires disponibles ont donc maintenant tous entre 40 et 50 ans.  
+La question qui se pose est donc de savoir si l'appareil que l'on a entre les mains, ou qu'on est sur le point d'acheter, est toujours capable de prendre des photos. Les prises de vues que l'on va faire seront elles correctement exposées ? Ne risque-t-on pas de gâcher de la pellicule onéreuse dans un appareil dont on ne connais pas l'état ?
+
+Il est possible, pour vérifier l'état d'un appareil, de le charger en pellicule et de faire une série de prises de vue de test. Cette méthode a toutefois l'inconvénient d'être couteuse en pellicule, longue à mettre en oeuvre et peut passer à coté de certains défauts.  
+L'idéal est de pouvoir vérifier au préalables toutes les fonctions de l'appareil avant de le charger en pellicule, voir avant de l'acheter.  
+Parmi les fonctions les plus critiques, il y a celle assurée par l'obturateur. Cette partie de l'appareil photo est un pièce d'horlogerie extrêmement délicate, dont la précision est fondamentale pour l'exposition de la pellicule. Comme c'est un système mécanique, il est soumis au phénomène d'usure, de frottement, de grippage qui peuvent altérer sont fonctionnement. Le contrôle de son bon fonctionnement, à l'aide d'un testeur d'obturateur, fait partie des opérations indispensables avant toute utilisation d'un appareil argentique que l'on ne connait pas.
+
+A la grande époque de l'argentique, les testeurs d'obturateurs étaient des appareils professionnels destinés aux fabricants et réparateurs d'appareils photo. Ils coutaient extrêmement cher et les réparateurs indépendants s'endettaient lourdement pour acquérir cet appareil indispensable à leur activité. Ils étaient complexes à utiliser et nécessitaient d'être calibrés régulièrement pour conserver leur fiabilité. 
+La question de leur fiabilité ne se posait pas. Ils étaient fabriqués par des spécialistes du métier, et utilisés également par des professionnels. Si l'appareil était correctement calibré, le résultat était fiable. Il n'y avait pas de doute à cela.
+ 
+Il est maintenant possible de trouver différentes sortes de modèles de testeurs d'obturateur. Cela va du petit montage open source à base d'Arduino à fabriquer soi-même jusqu'à l'appareil pour professionnel à plusieurs centaines d'euros, en passant par des modèles commerciaux à quelques dizaines d'euros.  
+Mais de nombreuses questions se posent face à cette offre très diverse : tous ces appareils donnent ils tous des résultats fiables ? Comment fonctionnent-ils ? Permettent ils de tester tout type de type d'obturateur et de format d'appareil photo ? Quelles sont les caratéristiques qui les distinguent en dehors du prix ?
+
+C'est précisement pour répondre à ces questions que j'ai rédigé cet article. Nous verrons dans un premier temps un rappel du rôle de l'obturateur, des différents familles d'obturateurs et de leurs caractéristiques, puis nous passerons en revue les différentes méthodes permettant de tester leur fonctionnement.
+
+# Obturateur central
+# Obturateur plan focal
+# Conclusion
