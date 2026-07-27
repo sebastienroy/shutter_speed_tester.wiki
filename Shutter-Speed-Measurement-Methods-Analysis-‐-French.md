@@ -78,9 +78,9 @@ Dans le cas d'un obturateur parfait les deux méthodes de mesure donnent égalem
 
 Toutefois, les obturateurs ne sont pas des objets parfaits. En particulier ils mettent un certain temps à s'ouvrir et à se refermer. La vitesse maximale d'un obturateur est justement conditionnée par ces phénomènes transitoires. Au point qu'à la vitesse maximale, on observe que le phénomène transitoire est prépondérant.
 Aux vitesses maximales, la courbe d'illumination d'un obturateur ressemble plus à un trapèze ou à une gaussienne qu'à un rectangle. Dans ce cas il n'existe pas un temps d'obturation, mais un ensemble de valeurs possibles. 
-On peut toutefois définir le temps effectif comme le temps moyen pondéré par l'illumination. Il est facile de démontrer mathématiquement que te = H /E0. Il est effectif, car cela va correspondre à l'exposition effective de la pellicule, qui réagit exactement de la même façon. 
+On peut toutefois définir le temps effectif comme le temps moyen pondéré par l'illumination. Il est facile de démontrer mathématiquement que te = H /E0. Il est effectif, car cela va correspondre à l'exposition effective de la pellicule, qui ne se soucie pas de l'allure de la courbe d'illumination mais qui est influencée uniquement par l'exposition totale. 
 
-Dans le cas d'un obturateur réel, la mesure par chronomètre donne des résultats intrinsèquement faux : selon le seuil de déclenchement du chronomètre, ou de l'intensité lumineuse, le temps mesuré sera différent.
+Dans le cas d'un obturateur réel, la mesure par chronomètre donne des résultats intrinsèquement faux : selon le seuil de déclenchement du chronomètre,  le temps mesuré sera différent.
 Et vice versa : pour un seuil de déclenchement donné, le temps mesuré sera différent selon l'intensité de la source lumineuse.
 
 Il existe toutefois un cas pour lequel la méthode est juste:
