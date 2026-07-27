@@ -71,6 +71,11 @@ Et donc mathématiquement, si l'on divise les deux membres de l'égalité par l'
 Si l'on dispose d'un appareil qui soit capable de mesurer à la fois l'exposition H et l'intensité lumineuse E0, on peut en déduire directement le temps par la formule ci dessus. C'est ce que j'appelle la méthode par intégration, car elle nécessite de calculer l'intégrale (la quantité totale) de lumière qui a frappé son détecteur. 
 Cette méthode peut sembler particulièrement tordue. Elle est objectivement plus complexe à mettre en oeuvre car mesurer de façon fiable une exposition et une intensité est bien plus difficile techniquement que mesurer simplement la présence ou l'absence de lumière. Mais nous verrons par la suite que si un appareil réussit à résoudre techniquement ces difficultés, il est capable de réaliser des mesures bien plus fiables qu'un appareil à chronomètre.
 
+## Méthodes graphique
+
+Il existe également d'autres méthodes de mesure, basées sur des analyses graphiques. Le document [iso:516-2019] décrit notamment une méthode utilisant un tambour rotatif.  
+Je n'en parlerai pas plus ici, cette méthode n'étant à ce que je sache pas utilisée par des appareils commerciaux existant à ce jour.
+
 # Obturateur parfait et obturateur réel
 
 Un obturateur parfait est soit totalement ouvert, soit totalement fermé. Aux basses vitesses (temps de pause élevés), les obturateurs peuvent être considérés comme parfait, ca ce qu'il se passe durant la transition entre ouvert et fermé est négligeable par rapport au reste.
