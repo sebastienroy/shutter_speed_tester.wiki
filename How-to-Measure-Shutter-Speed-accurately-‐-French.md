@@ -91,7 +91,7 @@ Pour qu'une mesure par chronomètre soit juste il faut donc:
 - que le seuil de déclenchement du chronomètre soit E0/2
 
 A contrario, la mesure par intégration est juste même dans le cas d'un obturateur réel, et quel que soit le profil d'ouverture et de fermeture de l'obturateur. Ce qu'elle mesure étant par construction le temps effectif, la valeur mesurée est représentative de l'exposition de la pellicule à cette vitesse là.  
-A noter que la mesure est parfaitement indépendante de l'intensité de la source lumineuse du dispositif. Comme H et E0 sont affectés de la même façon par l'intensité de la source lumineuse, ce facteur s'élimine dans la formule de calcul et le résultat de mesure n'est pas influencé par cette intensité.  
+A noter que la mesure par intégration est parfaitement indépendante de l'intensité de la source lumineuse du dispositif. Comme H et E0 sont affectés de la même façon par l'intensité de la source lumineuse, ce facteur s'élimine dans la formule de calcul et le résultat final n'est pas influencé par cette intensité.  
 
 
 # Obturateur central
