@@ -68,7 +68,30 @@ Un tel appareil est très simple à concevoir : les photodiodes conduisant le co
 Il est possible d'imaginer une autre façon de mesurer la vitesse d'obturation, qui se passe totalement de chronomètre. En effet, nous avons vu que l'exposition est le produit de l'intensité lumineuse et de la durée d'exposition. H = E0 x t.  
 Et donc mathématiquement, si l'on divise les deux membres de l'égalité par l'intensité, on a :  t = H / E0.  
 Si l'on dispose d'un appareil qui soit capable de mesurer à la fois l'exposition H et l'intensité lumineuse E0, on peut en déduire directement le temps par la formule ci dessus. C'est ce que j'appelle la méthode par intégration, car elle nécessite de calculer l'intégrale (la quantité totale) de lumière qui a frappé son détecteur. 
-Cette méthode peut sembler particulièrement tordue. Elle est objectivement plus complexe à mettre en oeuvre (mesurer de façon fiable une exposition et une intensité est bien plus difficile que mesurer simplement la présence ou l'absence de lumière). Mais nous verrons par la suite que si un appareil réussit à résoudre techniquement ces difficultés, il est capable de réaliser des mesures bien plus fiables qu'un appareil à chronomètre.
+Cette méthode peut sembler particulièrement tordue. Elle est objectivement plus complexe à mettre en oeuvre car mesurer de façon fiable une exposition et une intensité est bien plus difficile techniquement que mesurer simplement la présence ou l'absence de lumière. Mais nous verrons par la suite que si un appareil réussit à résoudre techniquement ces difficultés, il est capable de réaliser des mesures bien plus fiables qu'un appareil à chronomètre.
+
+# Obturateur parfait et obturateur réel
+
+Un obturateur parfait est soit totalement ouvert, soit totalement fermé. Aux basses vitesses (temps de pause élevés), les obturateurs peuvent être considérés comme parfait, ca ce qu'il se passe durant la transition entre ouvert et fermé est négligeable par rapport au reste.
+
+Dans le cas d'un obturateur parfait les deux méthodes de mesure donnent également des résultats parfaitement justes, aux imperfections instrumentales près. 
+
+Toutefois, les obturateurs ne sont pas des objets parfaits. En particulier ils mettent un certain temps à s'ouvrir et à se refermer. La vitesse maximale d'un obturateur est justement conditionnée par ces phénomènes transitoires. Au point qu'à la vitesse maximale, on observe que le phénomène transitoire est prépondérant.
+Aux vitesses maximales, la courbe d'illumination d'un obturateur ressemble plus à un trapèze ou à une gaussienne qu'à un rectangle. Dans ce cas il n'existe pas un temps d'obturation, mais un ensemble de valeurs possibles. 
+On peut toutefois définir le temps effectif comme le temps moyen pondéré par l'illumination. Il est facile de démontrer mathématiquement que te = H /E0. Il est effectif, car cela va correspondre à l'exposition effective de la pellicule, qui réagit exactement de la même façon. 
+
+Dans le cas d'un obturateur réel, la mesure par chronomètre donne des résultats intrinsèquement faux : selon le seuil de déclenchement du chronomètre, ou de l'intensité lumineuse, le temps mesuré sera différent.
+Et vice versa : pour un seuil de déclenchement donné, le temps mesuré sera différent selon l'intensité de la source lumineuse.
+
+Il existe toutefois un cas pour lequel la méthode est juste:
+Si l'on fait l'hypothèse que la courbe d'illumination est symétrique en son milieu, le temps effectif est celui mesuré à E0/2 (figure x).
+Pour qu'une mesure par chronomètre soit juste il faut donc:
+- que la courbe d'illumination de l'obturateur soit symétrique
+- que le seuil de déclenchement du chronomètre soit E0/2
+
+A contrario, la mesure par intégration est juste même dans le cas d'un obturateur réel, et quel que soit le profil d'ouverture et de fermeture de l'obturateur. Ce qu'elle mesure étant par construction le temps effectif, la valeur mesurée est représentative de l'exposition de la pellicule à cette vitesse là.  
+A noter que la mesure est parfaitement indépendante de l'intensité de la source lumineuse du dispositif. Comme H et E0 sont affectés de la même façon par l'intensité de la source lumineuse, ce facteur s'élimine dans la formule de calcul et le résultat de mesure n'est pas influencé par cette intensité.  
+
 
 # Obturateur central
 # Obturateur plan focal
