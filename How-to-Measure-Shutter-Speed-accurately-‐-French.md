@@ -85,7 +85,7 @@ Cette méthode peut sembler particulièrement tordue. Elle est objectivement plu
 ## Méthodes graphique
 
 Il existe également d'autres méthodes de mesure, basées sur des analyses graphiques. Le document [iso:516-2019] décrit notamment une méthode utilisant un tambour rotatif, et une méthode utilisant un oscilloscope.  
-Je n'en parlerai pas plus ici, ces méthodes n'étant à ce que je sache pas utilisée par des appareils commerciaux existant à ce jour.  
+Je n'en parlerai pas plus ici, ces méthodes n'étant à ce que je sache pas utilisées par des appareils commerciaux existant à ce jour.  
 
 # Obturateur parfait et obturateur réel
 
@@ -94,14 +94,20 @@ Un obturateur parfait est soit totalement ouvert, soit totalement fermé. Aux ba
 Dans le cas d'un obturateur parfait les deux méthodes de mesure donnent également des résultats parfaitement justes, aux imperfections instrumentales près. 
 
 Toutefois, les obturateurs ne sont pas des objets parfaits. En particulier ils mettent un certain temps à s'ouvrir et à se refermer. La vitesse maximale d'un obturateur est justement conditionnée par ces phénomènes transitoires. Au point qu'à la vitesse maximale, on observe que le phénomène transitoire est prépondérant.
-Aux vitesses maximales, la courbe d'illumination d'un obturateur ressemble plus à un trapèze ou à une gaussienne qu'à un rectangle. Dans ce cas il n'existe pas un temps d'obturation, mais un ensemble de valeurs possibles. 
-On peut toutefois définir le temps effectif comme le temps moyen pondéré par l'illumination. Il est facile de démontrer mathématiquement que te = H /E0. Il est effectif, car cela va correspondre à l'exposition effective de la pellicule, qui ne se soucie pas de l'allure de la courbe d'illumination mais qui est influencée uniquement par l'exposition totale. 
+Aux vitesses maximales, la courbe d'illumination d'un obturateur ressemble plus à un trapèze ou à une gaussienne qu'à un rectangle.  
+<img width="413" height="469" alt="{3B5B180E-D152-4594-A694-C21C6F7322F4}" src="https://github.com/user-attachments/assets/27928f8c-5ba2-4bf5-9944-84a87906f69e" />  
+
+Dans ce cas il n'existe pas un temps d'obturation, mais un ensemble de valeurs possibles, selon la valeur de seuil choisie, c'est à dire selon la valeur d'illumination qui déclenchera le chronomètre.  
+
+<img width="417" height="413" alt="{B30C4AFE-FCCE-47BF-9D3C-9537AAB3746B}" src="https://github.com/user-attachments/assets/f1e0ca2c-8f75-40c3-896d-65b93f5d80d0" />  
+
+On peut toutefois définir le temps effectif comme le temps moyen pondéré par l'illumination. Il est facile de démontrer mathématiquement que te = H / E0. Il est effectif, car cela va correspondre à l'exposition effective de la pellicule, qui ne se soucie pas de l'allure de la courbe d'illumination mais qui est influencée uniquement par l'exposition totale et l'illumination maximale. 
 
 Dans le cas d'un obturateur réel, la mesure par chronomètre donne des résultats intrinsèquement faux : selon le seuil de déclenchement du chronomètre,  le temps mesuré sera différent.
 Et vice versa : pour un seuil de déclenchement donné, le temps mesuré sera différent selon l'intensité de la source lumineuse.
 
 Il existe toutefois un cas pour lequel la méthode est juste:
-Si l'on fait l'hypothèse que la courbe d'illumination est symétrique en son milieu, le temps effectif est celui mesuré à E0/2 (figure x).
+Si l'on fait l'hypothèse que la courbe d'illumination est symétrique en son milieu, le temps effectif est celui mesuré à E0/2 (figure 7).
 Pour qu'une mesure par chronomètre soit juste il faut donc:
 - que la courbe d'illumination de l'obturateur soit symétrique
 - que le seuil de déclenchement du chronomètre soit E0/2
