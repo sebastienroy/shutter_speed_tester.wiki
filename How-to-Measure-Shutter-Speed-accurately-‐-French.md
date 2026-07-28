@@ -113,7 +113,11 @@ Pour qu'une mesure par chronomètre soit juste il faut donc:
 - que le seuil de déclenchement du chronomètre soit E0/2
 
 A contrario, la mesure par intégration est juste même dans le cas d'un obturateur réel, et quel que soit le profil d'ouverture et de fermeture de l'obturateur. Ce qu'elle mesure étant par construction le temps effectif, la valeur mesurée est représentative de l'exposition de la pellicule à cette vitesse là.  
+<img width="413" height="400" alt="{716E5676-F31F-47B1-AB3A-872FA4403E52}" src="https://github.com/user-attachments/assets/b3f3edc8-2734-4a18-b975-23b83e5a1a39" />  
+
 A noter que la mesure par intégration est parfaitement indépendante de l'intensité de la source lumineuse du dispositif. Comme H et E0 sont affectés de la même façon par l'intensité de la source lumineuse, ce facteur s'élimine dans la formule de calcul et le résultat final n'est pas influencé par cette intensité.  
+  
+
 
 Il existe deux familles d'obturateurs : les obturateurs centraux et les obturateurs plans focal.  
 Ces deux familles présentent des caractéristiques très différentes. Elles nécessitent des méthodes de test adaptées à leur caractéristiques techniques
@@ -122,6 +126,8 @@ Ces deux familles présentent des caractéristiques très différentes. Elles n�
 Un obturateur central est un obturateur situé proche du centre optique de l'appareil photo. Il est également appelé "leaf shutter" en anglais car constitué de feuillets qui vont s'écarter ou se refermer pour laisser passer ou pas la lumière.  On trouve sur ce type d'obturateur principalement aux deux extrémités de la gammes des appareils photos : sur les moyens et grands formats d'une part et sur les "point and shoot" d'autre part.
 
 Un obturateur central a pour caractéristique de permettre l'illumination simultanée de l'ensemble de l'image. 
+
+Les obturateurs centraux on en général une vitesse qui plafonne au 1/500s, voir moins. Leur vitesse est limitée par l'inertie mécanique des lamelles qui doivent s'ouvrir et se refermer sur toute la surface de l'obturateur.
 
 # Obturateur plan focal
 
