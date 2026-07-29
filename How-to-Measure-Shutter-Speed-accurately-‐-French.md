@@ -22,7 +22,7 @@
 
 # Préambule
 
-_Scientifique de formation, ingénieur de métier, et photographe argentique de loisir, c'est pour vérifier la fiabilité de mon appareil photo que je me suis fabriqué mon premier testeur d'obturateur, dont j'ai publié les plans en open-source. C'est à partir de ce moment que je me suis rendu compte que mesurer une vitesse d'obturation fait partie des choses qui ont l'air simple à première vue mais qui est en réalité bien plus complexe qu'il n'y parait.  
+_Scientifique de formation, ingénieur de métier, et photographe argentique de loisir, c'est pour vérifier la fiabilité de mes appareils photo que je me suis fabriqué mon premier testeur d'obturateur, dont j'ai publié les plans en open-source. C'est à partir de ce moment que je me suis rendu compte que mesurer une vitesse d'obturation fait partie des choses qui ont l'air simple à première vue mais qui est en réalité bien plus complexe qu'il n'y parait.  
 C'est pour prendre en compte cette complexité que je me suis efforcé d'améliorer sans cesse mes appareils, que je commercialise maintenant sur le site [PhotographyElectronics.com](https://photographyelectronics.com)._  
 _Afin d'aider le plus grand nombre à comprendre pourquoi mesurer la vitesse d'un obturateur n'est pas chose facile, et comment mes propres appareils font face à cette difficulté, j'ai rassemblé dans cet article l'état de mes propres connaissances et de mes analyses._  
 _On y trouve quelques notions un peu techniques qui nécessitent un peu de concentration, mais j'espère que cela restera compréhensible par le plus grand nombre._  
@@ -70,8 +70,11 @@ Afin de permettre la plus grande souplesse d'utilisation possible dans des condi
 La première méthode de mesure qui vient à l'esprit est la méthode du chronomètre. C'est très simple, il suffit de déclencher un chronomètre à l'ouverture de l'obturateur et d'arrêter ce chronomètre à la fermeture de l'obturateur.  
 <img width="421" height="394" alt="{EB40FE55-2293-42C3-B580-BA183075F693}" src="https://github.com/user-attachments/assets/0038a867-6c29-42c7-8c6f-a71c4b2b4e56" />  
 
-L'appareil à construire est donc un appareil qui sache successivement : détecter l'ouverture de l'obturateur, déclencher un chronomètre, détecter la fermeture arrêter le chronomètre.
-Un tel appareil est très simple à concevoir : les photodiodes conduisant le courant électrique lorsqu'elles sont illuminées, en plaçant une source de lumière d'un coté de l'obturateur et une photodiode et son circuit électronique de détection avec un chronomètre de l'autre coté, et le tour est joué.  
+L'appareil à construire est donc un appareil qui sache successivement : détecter l'ouverture de l'obturateur, déclencher un chronomètre, détecter la fermeture, arrêter le chronomètre.
+Un tel appareil est très simple à concevoir à l'aide de photodiodes (ou phototransistors), qui conduisent le courant électrique lorsqu'elles sont illuminées.  Il faut placer une source de lumière d'un coté de l'obturateur, une photodiode et son circuit électronique de détection ainsi que son chronomètre de l'autre coté, et le tour est joué.  
+
+On trouve en open-source des montages à base de microcontroleur Arduino qui font cela pour un investissement de quelques euros.  
+On trouve également des appareil commerciaux construits sur ce principe pour quelques dizaines à quelques centaines d'euros, selon leur qualité et la présence ou non de fonctions annexes.
 
 ## Méthode par intégration
 
@@ -82,14 +85,20 @@ Et donc mathématiquement, si l'on divise les deux membres de l'égalité par l'
 Si l'on dispose d'un appareil qui soit capable de mesurer à la fois l'exposition H et l'intensité lumineuse E0, on peut en déduire directement le temps par la formule ci dessus. C'est ce que j'appelle la méthode par intégration, car elle nécessite de mesurer l'intégrale (la quantité totale) de lumière qui a frappé son détecteur. 
 Cette méthode peut sembler particulièrement tordue. Elle est objectivement plus complexe à mettre en oeuvre car mesurer de façon fiable une exposition et une intensité est bien plus difficile techniquement que mesurer simplement la présence ou l'absence de lumière. Mais nous verrons par la suite que si un appareil réussit à résoudre techniquement ces difficultés, il est capable de réaliser des mesures bien plus fiables qu'un appareil à chronomètre.
 
-## Méthodes graphique
+## Méthodes graphiques
 
-Il existe également d'autres méthodes de mesure, basées sur des analyses graphiques. Le document [iso:516-2019] décrit notamment une méthode utilisant un tambour rotatif, et une méthode utilisant un oscilloscope.  
-Je n'en parlerai pas plus ici, ces méthodes n'étant à ce que je sache pas utilisées par des appareils commerciaux existant à ce jour.  
+Il existe également d'autres méthodes de mesure, basées sur des analyses graphiques. 
+Le document [iso:516-2019] décrit une méthode utilisant un tambour rotatif, qui permet d'évaluer les caractéristiques des obturateurs plan focal.  
+Une autre méthode est celle utilisant un oscilloscope : en branchant un oscilloscope à la sortie d'un circuit de détection, il est possible de visualiser la courbe d'ouverture et de fermeture de l'obturateur et d'évaluer sur le graphique le temps effectif.  
+Pour que cette technique soit fiable il faut que le circuit de détection présente des caractéristiques d'autant plus exigentes que la vitesse que l'on veut mesurer est élevée: linéarité de la réponse par rapport à l'illumination, bande passante (et donc réactivité) suffisante , etc.  
+Ces caractéristiques minimales sont décrites dans le document normatif [iso-516:2019].  
+
+Les illustrations présentes dans la suite ce document ont été réalisées à l'aide d'un oscilloscope numérique branché à la sortie du circuit de détection d'un Baby Shutter Tester mkII, qui répond aux exigences de la norme pour des vitesse jusqu'au 1/2000s. En pratique, ses caractéristiques permettent de également mesurer de façon tout à fait satisfaisante des vitesses au 1/4000s.  
+Note : Brancher un oscilloscope sur un Baby Shutter Tester mkII nécessite une légère modification de celui-ci. Si vous êtes intéressés par une telle modification, adressez-vous à son fabricant.
 
 # Obturateur parfait et obturateur réel
 
-Un obturateur parfait est soit totalement ouvert, soit totalement fermé. Aux basses vitesses (temps de pause élevés), les obturateurs peuvent être considérés comme parfait, ca ce qu'il se passe durant la transition entre ouvert et fermé est négligeable par rapport au reste.
+Un obturateur parfait est soit totalement ouvert, soit totalement fermé. Aux basses vitesses (temps de pause élevés), les obturateurs peuvent être considérés comme parfaits, car ce qu'il se passe durant la transition entre ouvert et fermé est négligeable par rapport au reste.
 
 Dans le cas d'un obturateur parfait les deux méthodes de mesure donnent également des résultats parfaitement justes, aux imperfections instrumentales près. 
 
@@ -101,15 +110,15 @@ Dans ce cas il n'existe pas un temps d'obturation, mais un ensemble de valeurs p
 
 <img width="417" height="413" alt="{B30C4AFE-FCCE-47BF-9D3C-9537AAB3746B}" src="https://github.com/user-attachments/assets/f1e0ca2c-8f75-40c3-896d-65b93f5d80d0" />  
 
-On peut toutefois définir le temps effectif comme le temps moyen pondéré par l'illumination. Il est facile de démontrer mathématiquement que te = H / E0. Il est effectif, car cela va correspondre à l'exposition effective de la pellicule, qui ne se soucie pas de l'allure de la courbe d'illumination mais qui est influencée uniquement par l'exposition totale et l'illumination maximale. 
+On peut toutefois définir le temps effectif comme le temps moyen pondéré par l'illumination. Il est facile de démontrer mathématiquement que te = H / E0. Il est effectif, car cela va correspondre à l'exposition effective de la pellicule, qui ne se soucie pas de l'allure de la courbe d'illumination mais qui est influencée uniquement par la quantité totale de lumière. Mathématiquement, le temps effectif d'une courbe d'illumination correspond à la largeur d'un rectangle de hauteur E0 et de surface égale à celle de la courbe considérée.  
 
 Dans le cas d'un obturateur réel, la mesure par chronomètre donne des résultats intrinsèquement faux : selon le seuil de déclenchement du chronomètre,  le temps mesuré sera différent.
 Et vice versa : pour un seuil de déclenchement donné, le temps mesuré sera différent selon l'intensité de la source lumineuse.
 
 Il existe toutefois un cas pour lequel la méthode est juste:
-Si l'on fait l'hypothèse que la courbe d'illumination est symétrique en son milieu, le temps effectif est celui mesuré à E0/2 (figure 7).
+Si l'on fait l'hypothèse que les courbes d'illumination à l'ouverture et à la fermeture sont symétriques en leur milieu, le temps effectif est identique à celui mesuré à E0/2 (figure 7).
 Pour qu'une mesure par chronomètre soit juste il faut donc:
-- que la courbe d'illumination de l'obturateur soit symétrique
+- que les courbes d'illumination à l'ouverture et à la fermeture de l'obturateur soit symétriques en leur milieu (cas d'un trapèse ou d'une gaussienne par exemple)
 - que le seuil de déclenchement du chronomètre soit E0/2
 
 A contrario, la mesure par intégration est juste même dans le cas d'un obturateur réel, et quel que soit le profil d'ouverture et de fermeture de l'obturateur. Ce qu'elle mesure étant par construction le temps effectif, la valeur mesurée est représentative de l'exposition de la pellicule à cette vitesse là.  
@@ -117,28 +126,73 @@ A contrario, la mesure par intégration est juste même dans le cas d'un obturat
 
 A noter que la mesure par intégration est parfaitement indépendante de l'intensité de la source lumineuse du dispositif. Comme H et E0 sont affectés de la même façon par l'intensité de la source lumineuse, ce facteur s'élimine dans la formule de calcul et le résultat final n'est pas influencé par cette intensité.  
   
+# Mesure des obturateurs réels
 
+On peut classer les obturateurs en deux familles distinctes : les obturateurs centraux et les obturateurs plans focal.  
+Un obturateur central est un obturateur placé proche du centre optique (généralement dans l'objectif). Un obturateur plan focal est un obturateur proche du plan focal (de la pellicule).  
 
-Il existe deux familles d'obturateurs : les obturateurs centraux et les obturateurs plans focal.  
-Ces deux familles présentent des caractéristiques très différentes. Elles nécessitent des méthodes de test adaptées à leur caractéristiques techniques
+(figure 9 schema des familles d'obturateur) 
 
-# Obturateur central
-Un obturateur central est un obturateur situé proche du centre optique de l'appareil photo. Il est également appelé "leaf shutter" en anglais car constitué de feuillets qui vont s'écarter ou se refermer pour laisser passer ou pas la lumière.  On trouve sur ce type d'obturateur principalement aux deux extrémités de la gammes des appareils photos : sur les moyens et grands formats d'une part et sur les "point and shoot" d'autre part.
+Ces deux familles présentent des caractéristiques très différentes. Elles nécessitent des méthodes de test adaptées à leur caractéristiques respectives.
 
-Un obturateur central a pour caractéristique de permettre l'illumination simultanée de l'ensemble de l'image. 
+## Obturateur central
+Un obturateur central est un obturateur situé proche du centre optique de l'appareil photo. Il est également appelé "leaf shutter" en anglais car constitué de feuillets qui vont s'écarter ou se refermer pour laisser passer ou pas la lumière.  On trouve sur ce type d'obturateur principalement aux deux extrémités de la gammes des appareils photos : sur les moyens et grands formats d'une part et sur les "point and shoot" d'autre part.  
 
 Les obturateurs centraux on en général une vitesse qui plafonne au 1/500s, voir moins. Leur vitesse est limitée par l'inertie mécanique des lamelles qui doivent s'ouvrir et se refermer sur toute la surface de l'obturateur.
 
-# Obturateur plan focal
 
-Un obturateur plan focal est un obturateur qui agit à proximité du plan focal de l'appareil photo. Il est constitué de deux rideaux. On trouve ce type d'obturateur principalement sur les formats 24x36 reflexes et télémétriques. 
+Un obturateur central a pour caractéristique de permettre l'illumination simultanée de l'ensemble de l'image. Cette illumination est toutefois progressive.  Comme chaque élément de surface de l'obturateur est mis à contribution pour illuminer chaque point de l'image, l'illumination augmente progressivement durant l'ouverture de l'obturateur, et diminue progressivement durant sa fermeture.  
 
-Un obturateur plan focal a pour caractéristique de ne pas illuminer simultanément chaque point de l'image.  
-flash
+Pour rendre compte correctement de cela, et s'approcher de la situation réelle, pour tester un obturateur central il est donc impératif d'éclairer avec une source de lumière diffuse l'ensemble de sa surface afin de la prendre en compte dans son intégralité.  
+Par ailleurs, toujours pour prendre en compte toute la surface de l'obturateur, le test devra être effectué à pleine ouverture du diaphragme.  
+
+(figure 10 toute la surface contribue)
+
+Notons que si la source de lumière est diffuse et par ailleurs proche de l'obturateur, chaque point du plan focal est éclairé de façon égale, au vignetage près. La mesure de la courbe d'illumination ne dépend donc pas de la taille du capteur.  
+
+(figure 11 courbe expérimentale d'illumination d'un obturateur central)
+
+Nous voyons sur la figure 11 que la courbe d'illumination d'un obturateur central présente trois phases :
+- l'ouverture
+- la pleine ouverture
+- la fermeture
+
+
+### Mesure d'un obturateur central au chronomètre
+
+- Si on mesure le temps d'ouverture au chronomètre à la base de la courbe (valeur de seuil faible ou forte illumination), le temps mesuré sera supérieur au temps effectif.  
+- Si on mesure le temps d'ouverture au chronomètre à la base de la courbe (valeur de seuil élevé ou faible illumination), le temps mesuré sera inférieur au temps effectif.  
+
+Selon le profil d'illumination, l'écart de mesure peut représenter jusqu'à 1 Ev, voir plus !  Sans précaution supplémentaire, et quelle que soit la qualité du circuit électronique, la mesure d'un obturateur central au chronomètre donne des résultats qui ne sont absolument pas fiables.
+
+Toutefois, 
+- si par un procédé de calibration quelconque, il est possible d'ajuster le seuil de déclenchement du chronomètre à E0/2, 
+- et que l'on peut faire l'approximation que les courbes d'ouverture et de fermeture sont symétriques en leur milieu,
+- Alors le temps mesuré à E0/2 est proche du temps effectif
+
+Les obturateurs centraux sont le plus souvent associés à un objectif, qui ont chacun une valeur d'ouverture et un coefficient de transmission propre. Donc, si l'appareil de mesure possède un mécanisme qui permet la calibration du déclenchement à E0/2, cette calibration devra être recommencée à chaque nouvel obturateur. 
+
+Si l'appareil possède une calibration dynamique, capable d'ajuster au cours de la mesure le seuil E0/2, le résultat sera approximativement fiable à la condition que les courbes d'illumination soient symétriques.
+
+
+### Mesure d'un obturateur central par intégration
+
+Par définition, une mesure par intégration donne directement la valeur du temps effectif.  
+La valeur du temps effectif mesurée par intégration sera donc fondamentalement juste, quelle que soit l'allure de la courbe d'illumination, aux imprécisions instrumentales près.
+
+## Obturateur plan focal
+
+Un obturateur plan focal est un obturateur qui agit à proximité du plan focal de l'appareil photo. On trouve ce type d'obturateur principalement sur les formats 24x36 reflexes et télémétriques. 
+
+Un obturateur plan focal a pour caractéristique de ne pas illuminer simultanément chaque point de l'image.  Il est constitué de deux rideaux qui se déplacent dans la même direction. 
+- Avant le déclenchement le premier rideau est fermé et le deuxième rideau est ouvert. 
+- Au moment du déclenchement, le premier rideau s'ouvre, puis après le temps d'exposition qui a été défini, le deuxième rideau se ferme.  
+- Pour réarmer le mécanisme sans voiler le film, le premier rideau est fermé, puis le deuxième rideau est ouvert.
+
 Les premiers modèles utilisent deux rideaux en tissus à déplacement horizontal, qui balayent l'ensemble de l'image en environ 12 millisecondes.
-Les modèles les plus récents utilisent des rideaux à déplacement vertical, qui balayent l'ensemble du cadre en généralement 6 millisecondes.  
-L'avantage de l'obturateur plan focal est qu'il permet des vitesses d'obturation très élevées. En effet, bien que les rideaux mettent 6 millisecondes à parcourir la surface de l'image, la fermeture du deuxième rideau est déclenchée avant que le premier ne soit complètement ouvert. Un rapide calcul montre que sur un appareil 24x36 dont les rideaux se déplacent horizontalement en 6 ms, à la vitesse de 1/1000s, la fente entre les deux rideaux ne fait que 4mm de large.  
-Ces obturateurs, bien que très performants, doivent être parfaitement réglés. En effet, non seulement le moment de déclenchent de chaque rideau doit correspondre à la vitesse souhaitée, mais si la vitesse de déplacement des rideaux est différente l'une de l'autre, l'image ne sera pas exposée de façon uniforme d'un bout à l'autre de l'image. Il est nécessaire de s'assurer non seulement que la vitesse est celle attendue, mais quelle est uniforme en tout point de l'image.  
+Les modèles les plus modernes utilisent des rideaux à lamelles à déplacement vertical, qui balayent l'ensemble du cadre en environ 6 millisecondes.  
+L'avantage de l'obturateur plan focal est qu'il permet des vitesses d'obturation très élevées, au 1/1000e de seconde voir plus rapide pour les modèles haut de gamme. En effet, bien que les rideaux mettent 6 millisecondes à parcourir la surface de l'image, la fermeture du deuxième rideau peut être déclenchée avant que le premier ne soit complètement ouvert. Un rapide calcul montre que sur un appareil 24x36 dont les rideaux se déplacent horizontalement en 6 ms, à la vitesse de 1/1000s, la fente entre les deux rideaux ne fait que 4mm de large.  
+Ces obturateurs, bien que très performants, doivent être parfaitement réglés. En effet, non seulement le moment de déclenchement de chaque rideau doit correspondre à la vitesse souhaitée, mais si la vitesse de déplacement des rideaux est différente l'une de l'autre, l'image ne sera pas exposée de façon uniforme d'un bout à l'autre de l'image. Il est donc nécessaire de s'assurer non seulement que la vitesse est celle attendue, mais quelle est uniforme en tout point de l'image.  
 Pour cela les testeurs d'obturateur plan focal mettent généralement en oeuvre trois capteur: un central et deux autres aux extrémités du cadre. Le capteur central sert de référence, et les deux autres permettent de vérifier l'écart de temps d'exposition par rapport à ce point central. Ce dispositif permet également de mesurer le temps de défilement de chacun des rideaux. Si l'exposition n'est pas uniforme, le réparateur pourra ajuster la vitesse de défilement des rideaux, par exemple en jouant sur la tension des ressorts, pour avoir une vitesse de défilement similaire des deux rideaux.
 
 Un particularité qu'il ne faut pas négliger est que les deux rideaux ne sont pas positionné exactement dans le même plan (voir figure ...) compte tenu du fait que la lumière arrive de multiple directions, mais principalement de biais aux bords du cadre, cela conduit à une exposition non uniforme d'un coté à l'autre du cadre. Avant de s'attacher à une éventuelle différence de vitesse entre les rideaux, il faut vérifier l'uniformité de l'exposition. Un défaut pouvant compenser l'autre, la différence d'exposition due à la parallaxe peut être compensée par une différence de temps de défilement.
