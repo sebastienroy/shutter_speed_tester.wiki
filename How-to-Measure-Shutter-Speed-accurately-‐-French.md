@@ -129,19 +129,20 @@ A noter que la mesure par intégration est parfaitement indépendante de l'inten
 # Mesure des obturateurs réels
 
 On peut classer les obturateurs en deux familles distinctes : les obturateurs centraux et les obturateurs plans focal.  
-Un obturateur central est un obturateur placé proche du centre optique (généralement dans l'objectif). Un obturateur plan focal est un obturateur proche du plan focal (de la pellicule).  
+Un obturateur central est un obturateur placé proche du centre optique (généralement dans l'objectif).  
+Un obturateur plan focal est un obturateur proche du plan focal (de la pellicule).  
 
 (figure 9 schema des familles d'obturateur) 
 
 Ces deux familles présentent des caractéristiques très différentes. Elles nécessitent des méthodes de test adaptées à leur caractéristiques respectives.
 
 ## Obturateur central
-Un obturateur central est un obturateur situé proche du centre optique de l'appareil photo. Il est également appelé "leaf shutter" en anglais car constitué de feuillets qui vont s'écarter ou se refermer pour laisser passer ou pas la lumière.  On trouve sur ce type d'obturateur principalement aux deux extrémités de la gammes des appareils photos : sur les moyens et grands formats d'une part et sur les "point and shoot" d'autre part.  
+Comme dit plus haut, un obturateur central est un obturateur situé proche du centre optique de l'appareil photo. Il est également appelé "leaf shutter" en anglais car constitué de feuillets qui vont s'écarter ou se refermer pour laisser passer ou pas la lumière.  On trouve sur ce type d'obturateur principalement aux deux extrémités de la gammes des appareils photos : sur les moyens et grands formats d'une part et sur les "point and shoot" d'autre part.  
 
-Les obturateurs centraux on en général une vitesse qui plafonne au 1/500s, voir moins. Leur vitesse est limitée par l'inertie mécanique des lamelles qui doivent s'ouvrir et se refermer sur toute la surface de l'obturateur.
+Les obturateurs centraux ont en général une vitesse maximale qui plafonne au 1/500s, voir moins. Leur vitesse est limitée par l'inertie mécanique des lamelles qui doivent s'ouvrir et se refermer sur toute la surface de l'obturateur.
 
 
-Un obturateur central a pour caractéristique de permettre l'illumination simultanée de l'ensemble de l'image. Cette illumination est toutefois progressive.  Comme chaque élément de surface de l'obturateur est mis à contribution pour illuminer chaque point de l'image, l'illumination augmente progressivement durant l'ouverture de l'obturateur, et diminue progressivement durant sa fermeture.  
+Un obturateur central permet l'illumination simultanée de l'ensemble de l'image. Cette illumination est toutefois progressive.  Comme chaque élément de surface de l'obturateur est mis à contribution pour illuminer chaque point de l'image, l'illumination augmente progressivement durant l'ouverture de l'obturateur, et diminue progressivement durant sa fermeture.  
 
 Pour rendre compte correctement de cela, et s'approcher de la situation réelle, pour tester un obturateur central il est donc impératif d'éclairer avec une source de lumière diffuse l'ensemble de sa surface afin de la prendre en compte dans son intégralité.  
 Par ailleurs, toujours pour prendre en compte toute la surface de l'obturateur, le test devra être effectué à pleine ouverture du diaphragme.  
@@ -161,16 +162,16 @@ Nous voyons sur la figure 11 que la courbe d'illumination d'un obturateur centra
 ### Mesure d'un obturateur central au chronomètre
 
 - Si on mesure le temps d'ouverture au chronomètre à la base de la courbe (valeur de seuil faible ou forte illumination), le temps mesuré sera supérieur au temps effectif.  
-- Si on mesure le temps d'ouverture au chronomètre à la base de la courbe (valeur de seuil élevé ou faible illumination), le temps mesuré sera inférieur au temps effectif.  
+- Si on mesure le temps d'ouverture au chronomètre à la base de la courbe (valeur de seuil élevée ou faible illumination), le temps mesuré sera inférieur au temps effectif.  
 
-Selon le profil d'illumination, l'écart de mesure peut représenter jusqu'à 1 Ev, voir plus !  Sans précaution supplémentaire, et quelle que soit la qualité du circuit électronique, la mesure d'un obturateur central au chronomètre donne des résultats qui ne sont absolument pas fiables.
+Selon le profil d'illumination, l'écart de mesure peut représenter jusqu'à 1 Ev, voir plus !  Sans précaution supplémentaire, et quelle que soit la qualité du circuit électronique utilisé, la mesure d'un obturateur central au chronomètre donne des résultats qui peuvent être très différents du temps effectif.
 
 Toutefois, 
 - si par un procédé de calibration quelconque, il est possible d'ajuster le seuil de déclenchement du chronomètre à E0/2, 
 - et que l'on peut faire l'approximation que les courbes d'ouverture et de fermeture sont symétriques en leur milieu,
 - Alors le temps mesuré à E0/2 est proche du temps effectif
 
-Les obturateurs centraux sont le plus souvent associés à un objectif, qui ont chacun une valeur d'ouverture et un coefficient de transmission propre. Donc, si l'appareil de mesure possède un mécanisme qui permet la calibration du déclenchement à E0/2, cette calibration devra être recommencée à chaque nouvel obturateur. 
+Les obturateurs centraux sont le plus souvent associés à un objectif, qui ont chacun une valeur d'ouverture et un coefficient de transmission propre. Donc, si l'appareil de mesure possède un mécanisme qui permet la calibration du déclenchement à E0/2, cette calibration devra être recommencée à chaque nouvel obturateur testé. 
 
 Si l'appareil possède une calibration dynamique, capable d'ajuster au cours de la mesure le seuil E0/2, le résultat sera approximativement fiable à la condition que les courbes d'illumination soient symétriques.
 
@@ -186,12 +187,12 @@ Un obturateur plan focal est un obturateur qui agit à proximité du plan focal 
 
 Un obturateur plan focal a pour caractéristique de ne pas illuminer simultanément chaque point de l'image.  Il est constitué de deux rideaux qui se déplacent dans la même direction. 
 - Avant le déclenchement le premier rideau est fermé et le deuxième rideau est ouvert. 
-- Au moment du déclenchement, le premier rideau s'ouvre, puis après le temps d'exposition qui a été défini, le deuxième rideau se ferme.  
+- Au moment du déclenchement, le premier rideau s'ouvre, puis, après le temps d'exposition qui a été défini, le deuxième rideau se ferme.  
 - Pour réarmer le mécanisme sans voiler le film, le premier rideau est fermé, puis le deuxième rideau est ouvert.
 
-Les premiers modèles utilisent deux rideaux en tissus à déplacement horizontal, qui balayent l'ensemble de l'image en environ 12 millisecondes.
+Les modèles d'obturateurs plan focal les plus anciens mettent en oeuvre deux rideaux en tissus à déplacement horizontal, qui balayent l'ensemble de l'image en environ 12 millisecondes.
 Les modèles les plus modernes utilisent des rideaux à lamelles à déplacement vertical, qui balayent l'ensemble du cadre en environ 6 millisecondes.  
-L'avantage de l'obturateur plan focal est qu'il permet des vitesses d'obturation très élevées, au 1/1000e de seconde voir plus rapide pour les modèles haut de gamme. En effet, bien que les rideaux mettent 6 millisecondes à parcourir la surface de l'image, la fermeture du deuxième rideau peut être déclenchée avant que le premier ne soit complètement ouvert. Un rapide calcul montre que sur un appareil 24x36 dont les rideaux se déplacent horizontalement en 6 ms, à la vitesse de 1/1000s, la fente entre les deux rideaux ne fait que 4mm de large.  
+L'avantage de l'obturateur plan focal est qu'il permet des vitesses d'obturation très élevées, au 1/1000e de seconde voir plus rapide pour les modèles haut de gamme. En effet, bien que les rideaux mettent 6 millisecondes à parcourir la surface de l'image, la fermeture du deuxième rideau peut être déclenchée avant que le premier ne soit complètement ouvert. Un rapide calcul montre que sur un appareil 24x36 dont les rideaux se déplacent horizontalement en 6 ms, à la vitesse de 1/1000s, l'espacement entre les deux rideaux ne fait que 4mm de large.  
 Ces obturateurs, bien que très performants, doivent être parfaitement réglés. En effet, non seulement le moment de déclenchement de chaque rideau doit correspondre à la vitesse souhaitée, mais si la vitesse de déplacement des rideaux est différente l'une de l'autre, l'image ne sera pas exposée de façon uniforme d'un bout à l'autre de l'image. Il est donc nécessaire de s'assurer non seulement que la vitesse est celle attendue, mais quelle est uniforme en tout point de l'image.  
 Pour cela les testeurs d'obturateur plan focal mettent généralement en oeuvre trois capteur: un central et deux autres aux extrémités du cadre. Le capteur central sert de référence, et les deux autres permettent de vérifier l'écart de temps d'exposition par rapport à ce point central. Ce dispositif permet également de mesurer le temps de défilement de chacun des rideaux. Si l'exposition n'est pas uniforme, le réparateur pourra ajuster la vitesse de défilement des rideaux, par exemple en jouant sur la tension des ressorts, pour avoir une vitesse de défilement similaire des deux rideaux.
 
