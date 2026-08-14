@@ -132,6 +132,8 @@ On peut classer les obturateurs en deux familles distinctes : les obturateurs ce
 Un obturateur central est un obturateur placé proche du centre optique (généralement dans l'objectif).  
 Un obturateur plan focal est un obturateur proche du plan focal (de la pellicule).  
 
+<img width="422" height="421" alt="image" src="https://github.com/user-attachments/assets/82bcd5f6-1c1d-408f-bd62-df49d022441a" />
+
 (figure 9 schema des familles d'obturateur) 
 
 Ces deux familles présentent des caractéristiques très différentes. Elles nécessitent des méthodes de test adaptées à leur caractéristiques respectives.
